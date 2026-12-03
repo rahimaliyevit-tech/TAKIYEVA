@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAKIYEVA | Modern Azerbaijani Heritage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+    <header>
+        <div class="logo-frame">
+            <a href="#home" aria-label="TAKIYEVA Ana Səhifə">
+                <img src="logo.png" alt="TAKIYEVA Logo" class="logo">
+            </a>
+        </div>
+        <p class="tagline">Modern Azerbaijani Heritage</p>
+        <nav>
+            <a href="#home">Ana səhifə</a>
+            <a href="#jar-section">Kavanoz</a>
+            <a href="#packaging-section">Qablaşdırma</a>
+            <a href="#payment-section">Ödəniş və Əlaqə</a>
+            <a href="#order-section">Sifariş</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO BÖLMƏSİ -->
+        <section id="home" class="hero-section">
+            <span class="heritage-badge">Azerbaijani Heritage Culture</span>
+            <h2>Something special in every jar.</h2>
+            <p>
+                TAKIYEVA ilə öz tərzini yarat. Azərbaycan zərifliyini müasir estetikayla birləşdirən, hər büdcəyə və zövqə uyğun xüsusi bijuteriya kavanozları.
+            </p>
+            <a href="#order-section" class="btn-primary">Kavanozunu yarat</a>
+        </section>
+
+        <!-- KAVANOZ TƏQDİMATI -->
+        <section id="jar-section" class="product-showcase">
+            <div class="product-image">
+                <img src="kavanoz.png" alt="TAKIYEVA Bijuteriya Kavanozu">
+            </div>
+            <div class="product-info">
+                <span>Bizim hekayəmiz</span>
+                <h2>Zərifliyin şüşəyə sığan parıltısı</h2>
+                <p>
+                    Hər bir kavanoz yalnız bəzək əşyaları toplusu deyil — sənin əhvalını, xarakterini və üslubunu əks etdirən unikal kompozisiyadır. Sevimli rənglərini və takı növlərini seç, gerisini bizə həvalə et.
+                </p>
+            </div>
+        </section>
+
+        <!-- QABLAŞDIRMA BÖLMƏSİ -->
+        <section id="packaging-section" class="product-showcase packaging-reverse">
+            <div class="product-info">
+                <span>Hədiyyəlik təqdimat</span>
+                <h2>Zövqlü qablaşdırma, hazır hədiyyə</h2>
+                <p>
+                    Hər bir sifariş TAKIYEVA loqolu xüsusi çanta, zərif lent və səliqəli qoruyucu təqdimatla hazırlanır — istər özün üçün, istərsə də sevdiklərinə xüsusi hədiyyə kimi tam hazır şəkildə təqdim olunur.
+                </p>
+            </div>
+            <div class="product-image">
+                <img src="qablasdirma.png" alt="TAKIYEVA Hədiyyə Çantası">
+            </div>
+        </section>
+
+        <!-- ÖDƏNİŞ METODLARI VƏ SOSİAL ŞƏBƏKƏLƏR -->
+        <section id="payment-section" class="info-grid-section">
+            <div class="info-card">
+                <span>Ödəniş üsulları</span>
+                <h3>Rahat və təhlükəsiz ödəniş</h3>
+                <ul class="info-list">
+                    <li><strong>Nağd ödəniş:</strong> Çatdırılma zamanı</li>
+                    <li><strong>Kartdan karta (P2P):</strong> Bank kartı ilə sürətli köçürmə</li>
+                    <li><strong>Mobil cüzdanlar:</strong> Birbank / m10 ilə ödəniş</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <span>Əlaqə və sosial şəbəkələr</span>
+                <h3>Bizimlə birbaşa əlaqə saxla</h3>
+                <p class="contact-phone">
+                    <strong>Telefon / WhatsApp:</strong> <a href="tel:+994515039711">+994 51 503 97 11</a>
+                </p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/takiyevaa_/" target="_blank" rel="noopener noreferrer">Instagram (@takiyevaa_)</a>
+                    <a href="https://www.tiktok.com/@takiyevaa_" target="_blank" rel="noopener noreferrer">TikTok (@takiyevaa_)</a>
+                    <a href="https://wa.me/994515039711" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SİFARİŞ FORMASI -->
+        <section id="order-section" class="order-section">
+            <h2>Öz kavanozunu yarat</h2>
+            <p>Büdcəni, ödəniş üsulunu və istəklərini qeyd et, sənin üçün fərdiləşdirilmiş seçimi dərhal hazırlayaq.</p>
+
+            <form id="orderForm">
+                <input type="text" id="name" placeholder="Adınız" required>
+                <input type="tel" id="phone" placeholder="Əlaqə nömrəniz (məs: 051 503 97 11)" required>
+                <input type="number" id="budget" placeholder="Büdcəniz (AZN)" min="5" required>
+                <select id="paymentMethod" required>
+                    <option value="" disabled selected>Ödəniş metodunu seçin</option>
+                    <option value="Nağd ödəniş">Nağd ödəniş</option>
+                    <option value="Kartdan karta (P2P)">Kartdan karta (P2P)</option>
+                    <option value="Birbank / m10">Birbank / m10</option>
+                </select>
+                <textarea id="details" placeholder="Hansı takıları istəyirsiniz? (məs: sırğa, boyunbağı, qolbaq...)" required></textarea>
+                <button type="submit">Sifarişimi göndər</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>TAKIYEVA</strong> — Modern Azerbaijani Heritage | Tel: +994 51 503 97 11</p>
+        <p style="margin-top: 6px;">
+            <a href="https://www.instagram.com/takiyevaa_/" target="_blank" rel="noopener noreferrer" style="color: #874b5d; text-decoration: none; margin-right: 12px;">Instagram</a>
+            <a href="https://www.tiktok.com/@takiyevaa_" target="_blank" rel="noopener noreferrer" style="color: #874b5d; text-decoration: none;">TikTok</a>
+        </p>
+        <p style="margin-top: 8px; font-size: 11px; color: #8e7a81;">&copy; 2026 TAKIYEVA. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+    <script>
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const whatsappNumber = "994515039711";
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const budget = document.getElementById('budget').value.trim();
+            const paymentMethod = document.getElementById('paymentMethod').value;
+            const details = document.getElementById('details').value.trim();
+
+            const message = `Salam TAKIYEVA! Yeni kavanoz sifarişi etmək istəyirəm:%0A%0A` +
+                            `👤 *Müştəri:* ${name}%0A` +
+                            `📞 *Nömrə:* ${phone}%0A` +
+                            `💰 *Büdcə:* ${budget} AZN%0A` +
+                            `💳 *Ödəniş:* ${paymentMethod}%0A` +
+                            `✨ *İstəklər:* ${details}`;
+
+            window.open(`https://wa.me/${whatsappNumber}?text=${message}`, '_blank');
+        });
+    </script>
+</body>
+</html>
